@@ -339,3 +339,7 @@ src/lib/format.ts         money (stored as whole cents) and dd/MM/yyyy dates
 tests/                    automated tests
 scripts/seed-demo.ts      fake demo data
 ```
+
+## Licence
+
+MIT: free to use, copy and change, as long as the copyright notice stays. See [LICENSE](LICENSE).
